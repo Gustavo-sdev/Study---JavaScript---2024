@@ -1,0 +1,57 @@
+body{
+                background-color: rgb(129, 110, 110);
+                color: white;
+                margin: 0;
+            }
+
+            h1, h2{
+                text-align: center;
+                color: rgb(13, 13, 14);
+            }
+
+             h1{
+                text-transform: uppercase;
+            }
+
+            p{
+                text-align: justify;
+                color: white;
+            ;}
+
+            header{
+                background-color: azure;
+                color: rgb(0, 0, 0);
+            }
+
+            main{
+                margin: auto 20%;
+            }
+
+            footer{
+                background-color: color(a98-rgb red green blue)
+                color: black;
+            }
+
+            .destaque{
+                background-color: brown;
+                color: azure;
+                padding: 20px;
+                margin-bottom: 20px;
+            }
+
+            #img-logo{
+                width: 50px;
+            }
+
+            nav li {
+                display: inline;
+                margin-left: 20px;
+                color: rgb(0, 0, 0);
+                font-weight: bold;
+                border: 2px solid green;
+                padding: 5px;
+            }
+
+            nav{
+                float: right;
+            }
