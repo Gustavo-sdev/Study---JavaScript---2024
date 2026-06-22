@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eleitores</title>
+
+    <script>
+
+        const anoVotacao = Number(prompt('Digite o ano da eleição'))
+        const anoNascimento = Number(prompt('Digite o ano de nacimento'))
+
+        const idade = anoVotacao - anoNascimento
+
+        if(idade <16){
+            console.log('Você não tem idade minima para votar. sua idade é ' + idade + ' anos')
+        }else if(idade >=16 && idade<18){
+            console.log('Você pode ou não votar  ' + idade + ' anos')
+        }else if(idade >= 18 && idade < 65){
+            console.log('Você é obrigado a votar, sua idade é ' + idade + ' anos')
+
+        }
+
+
+
+    </script>
+
+
+
+</head>
+<body>
+
+
+    
+</body>
+</html>
